@@ -1,7 +1,7 @@
 class Decimo < Formula
   desc "Arbitrary-precision calculator"
   homepage "https://github.com/forfudan/decimo"
-  version "0.15.0"
+  version "0.17.0"
   license "Apache-2.0"
 
   # The URLs interpolate `version`, so a release bump is the version above
@@ -10,18 +10,18 @@ class Decimo < Formula
   on_macos do
     on_arm do
       url "https://github.com/forfudan/decimo/releases/download/v#{version}/decimo-#{version}-darwin-arm64.tar.gz"
-      sha256 "6b91b1483acc0bb99f718ece7db22332a6a563c9d01486275f5d4f250b3616a1"
+      sha256 "1473c75142cf9cd5c76cbdd0322d5b71eaa9600e22b0a6a79e4d4344c8df2c2e"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/forfudan/decimo/releases/download/v#{version}/decimo-#{version}-linux-x86_64.tar.gz"
-      sha256 "8071a12ef43c7dea8aec799b862f1a1da91a2bd7a80c341adbfad53b2bb7364c"
+      sha256 "21b6e5604162a516fead15864341125f7451bfd22fde7f5a5bb9e9f591126116"
     end
     on_arm do
       url "https://github.com/forfudan/decimo/releases/download/v#{version}/decimo-#{version}-linux-aarch64.tar.gz"
-      sha256 "eb935778fdec8e9a8d50805d3e08a408d602a418e62b9e4b87939bd76c1dcd67"
+      sha256 "69d08817545fe823c80b15f3fea1290172fc8d0d129294992341b62ea1097359"
     end
   end
 
