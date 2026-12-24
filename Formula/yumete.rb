@@ -1,7 +1,7 @@
 class Yumete < Formula
   desc "CJK-aware terminal editor for Chinese prose, with the Yume IME built in"
   homepage "https://github.com/forfudan/yumete"
-  version "0.32.0"
+  version "0.33.0"
   license "Apache-2.0"
 
   # The URLs interpolate `version`, so a release bump is the version above and
@@ -11,18 +11,18 @@ class Yumete < Formula
   on_macos do
     on_arm do
       url "https://github.com/forfudan/yumete/releases/download/v#{version}/yumete-#{version}-darwin-arm64.tar.gz"
-      sha256 "eeeceb14663e19e8b6664cd10459ff64c694b5638189b214ee38f8b822822a6f"
+      sha256 "1f1118c246014f9052dbbff88f5155bdb0de0e5ca817690be4d73a93a49fc953"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/forfudan/yumete/releases/download/v#{version}/yumete-#{version}-linux-x86_64.tar.gz"
-      sha256 "943c308122859f709a59b5b3a0191dc4517fc7641df7392b40f0bcc23b82fc37"
+      sha256 "123c1fe1413ab0541929eda80a01ed3e7623575542e0c8a97ef6d3d76c9fd0cf"
     end
     on_arm do
       url "https://github.com/forfudan/yumete/releases/download/v#{version}/yumete-#{version}-linux-aarch64.tar.gz"
-      sha256 "b55046aee5eff2df6eadde3388b8065f20ef3f7c5c6e64f7ff176d5cfff40e41"
+      sha256 "951a0844c21bb3f3a56abf4b7c81f38c4b59b5c602725d76adb5e0363a4d1969"
     end
   end
 
